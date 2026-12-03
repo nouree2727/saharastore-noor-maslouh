@@ -28,4 +28,4 @@ jobs:
         run: npm ci
 
       - name: Compiler le projet
-        run: npm run buildgit add .github/workflows/ci.yml
+        run: npm run build
